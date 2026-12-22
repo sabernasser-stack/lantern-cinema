@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lantern Picture House — book a seat</title>
+<meta name="description" content="Cinema booking demo: pick a film, a showtime and seats, see the total, confirm. Self-built front-end demo by Eng Saber." />
+<meta name="theme-color" content="#1a0d12" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<div class="demo-bar"><strong>DEMO</strong> A sample booking flow built by <b>Eng Saber</b>. Lantern Picture House is not a real cinema.</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#top"><span class="lamp" aria-hidden="true"></span>Lantern</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#films">Films</a>
+      <a href="#booking">Seats</a>
+      <a href="#info">Visit</a>
+    </nav>
+    <button class="cart" id="cart-btn" aria-controls="summary" aria-expanded="false">
+      <span id="cart-count">0 seats</span>
+    </button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">Now showing · 35mm &amp; digital</span>
+      <h1>Two screens. Seven films.<br /><span class="accent">Pick your seat.</span></h1>
+      <p class="lead">A small repertory cinema. Choose a film and a showtime, then pick seats on the map. Prices update as you go.</p>
+    </div>
+  </section>
+
+  <section class="section" id="films">
+    <div class="container">
+      <h2 class="section-title">Today's programme</h2>
+      <div class="film-grid" id="film-grid"></div>
+    </div>
+  </section>
+
+  <section class="section booking" id="booking">
+    <div class="container booking-grid">
+      <div>
+        <h2 class="section-title">Pick your seats</h2>
+        <p class="hint" id="booking-hint">Choose a film above to start.</p>
+        <div class="screen"><span>SCREEN</span></div>
+        <div class="seat-map" id="seat-map" role="group" aria-label="Seat map"></div>
+        <div class="legend">
+          <span><i class="dot free"></i>free</span>
+          <span><i class="dot taken"></i>taken</span>
+          <span><i class="dot mine"></i>your seat</span>
+        </div>
+      </div>
+      <aside class="summary" id="summary">
+        <h3>Your booking</h3>
+        <p class="film-line" id="film-line">No film selected</p>
+        <ul class="seat-list" id="seat-list"><li class="empty">No seats yet</li></ul>
+        <div class="row"><span>Tickets</span><b id="ticket-total">0.00</b></div>
+        <div class="row"><span>Booking fee</span><b>0.50</b></div>
+        <div class="row total"><span>Total</span><b id="grand-total">0.00</b></div>
+        <button class="btn btn-primary" id="confirm" type="button" disabled>Confirm booking</button>
+        <p class="fine">Max 6 seats per booking. Demo only, nothing is charged.</p>
+        <div class="ticket" id="ticket" hidden>
+          <b>Booked</b>
+          <span id="ticket-text"></span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section info" id="info">
+    <div class="container info-grid">
+      <div><h2 class="section-title">Visit</h2><p>14 Harbour Lane (demo address). Doors open 30 minutes before the first show.</p></div>
+      <div><h2 class="section-title">Prices</h2><p>Standard £9.50 · Concession £7.00 · Late show £6.50. Booking fee 50p per order.</p></div>
+      <div><h2 class="section-title">Access</h2><p>Step-free access to both screens, hearing loop in Screen 1, two wheelchair spaces per row.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container">© <span id="year"></span> Lantern Picture House — a self-built demo by Eng Saber. All films are invented.</div></footer>
+<script src="js/app.js" defer></script>
+</body>
+</html>
