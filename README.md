@@ -1,12 +1,12 @@
 # Lantern Picture House — cinema seat booking
 
-A small repertory cinema booking flow: pick a film, pick a showtime, choose seats on a seat map, watch the total update, confirm and get a booking reference.
+![Lantern at work: choosing a film and showtime, picking seats on the map, and the booking reference appearing](docs/preview.gif)
 
-![Preview](docs/preview.png)
+A small repertory cinema booking flow: pick a film, pick a showtime, choose seats on a seat map, watch the total update, confirm and get a booking reference.
 
 **Live demo:** https://sabernasser-stack.github.io/lantern-cinema/
 
-**This is a self-built demo**, not client work: the cinema, the films and the prices are invented, and no booking is made or charged.
+**This is a self-built demo.** The cinema, the films and the prices are invented, and no booking is made or charged.
 
 ## What it demonstrates
 
